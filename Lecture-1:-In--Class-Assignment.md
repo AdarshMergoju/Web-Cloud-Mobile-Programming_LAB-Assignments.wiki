@@ -10,17 +10,17 @@ Welcome to the Web-Cloud-Mobile-Programming_LAB-Assignments wiki!
 4) The screenshots of the procedure have been captured and put in the Documentation directory as requested.
 ![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/2.%20Cloning%20empty%20repository%20to%20local.png)
 
-https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/4.%20commit%20change%20.png
+![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/4.%20commit%20change%20.png)
 
-https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/5.%20git%20status%20check.png
+![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/5.%20git%20status%20check.png)
 
-https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/6.%20SSH%20Key%20generation.png
+![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/6.%20SSH%20Key%20generation.png)
 
-https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/7.%20Pushing%20change%20to%20remote.png
+![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/7.%20Pushing%20change%20to%20remote.png)
 
-https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/8.%20Generated%20SSH%20Key.png
+![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/8.%20Generated%20SSH%20Key.png)
 
-https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/9.%20SSH%20to%20github%20testing.png
+![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/HTML%20Task/9.%20SSH%20to%20github%20testing.png)
 
 5) The HTML page describing the Git repository creation has been made consisting of the basic HTML utilities mentioned in the assignment.
 6) The images on the page are clickable and direct you to the GitHub location where they are stored.
@@ -36,3 +36,5 @@ https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/bl
 5) I couldn't add the recent tabs display as they prove to be a little difficult.
 6) I managed to get a grid-like frame displaying commonly accessed websites.
 7) The modified HTML page and CSS style sheet can be accessed herewith: https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/tree/master/Lecture%201/Source/InClass/CSS_InClass/GoogleTask  
+
+![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%201/Documentation/CSS%20Task/Screen%20Shot%202018-01-25%20at%206.44.00%20PM.png)
