@@ -1,7 +1,7 @@
 Welcome to the Web-Cloud-Mobile-Programming_LAB-Assignments wiki!
-Lecture 1: HTML and CSS
+## Lecture 1: HTML and CSS
 
-In-class HTML Task: 
+### In-class HTML Task: 
 
 1) First, downloaded the WebStorm development IDE from JetBrains.
 2) Since I already had a Github account, I just had to create a Repository naming it Web/Cloud/Mobile/Programming _Lab-assignments.
@@ -12,7 +12,7 @@ In-class HTML Task:
 7) The youtube video of a known publisher of assisting one in Github has been embedded at the end of the page.
 8) The HTML page named html_index.html can be found here **https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/tree/master/Lecture%201/Source**
 
-In-class CSS task:
+### In-class CSS task:
 
 1) The source code for the google task page was first downloaded.
 2) The bell icon and image file to replace the sign in button were downloaded first to the local machine.
