@@ -6,4 +6,4 @@ https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/bl
 2. The Html code for running the JavaScript file is found here.
 https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%202/rps.html
 
-![sk](/Users/adarsh/Desktop)
+![Game Start](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%202/Images/Screen%20Shot%202018-02-02%20at%2011.38.58%20AM.png)
