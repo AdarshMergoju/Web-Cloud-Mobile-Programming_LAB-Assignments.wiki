@@ -1,5 +1,7 @@
 # Lecture 2: HTML and JavaScript
 
+## Task 1
+
 1. The Javascript code for the game Rock, Paper Scissors is written here. 
 https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%202/rps.js
 
