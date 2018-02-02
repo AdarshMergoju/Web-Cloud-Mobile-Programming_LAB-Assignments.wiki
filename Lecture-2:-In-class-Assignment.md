@@ -20,3 +20,4 @@ https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/bl
 **Declares the result**
 ![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Lecture%202/Images/Screen%20Shot%202018-02-02%20at%2011.39.09%20AM.png)
 
+## RWD Task
