@@ -18,6 +18,10 @@ Course Registration: This website allows the students to choose a course based o
 
 ![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%20-%201/Documentation/Dance.png)
 
-* AFter clicking the register button, it registers the user and takes you back to the main page to login again.
+* AFter clicking the register button, it registers the user and takes you back to the main page to log in again.
 
 ![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%20-%201/Documentation/Register%20Here.png)
+
+The codes for the pages can be found in the source directory herewith:
+
+https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/tree/master/Assignment%20-%201/Source
