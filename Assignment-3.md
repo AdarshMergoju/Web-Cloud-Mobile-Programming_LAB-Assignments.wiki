@@ -10,3 +10,8 @@
 * Use the API key to access videos from the search bar.
 
 ![Key](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%20-%203/Documentation/Youtube%20api/APi%20Key.png)
+
+* The code snippet for that is as follows.
+
+![code snippet](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%20-%203/Documentation/Youtube%20api/Api%20Embedded.png)
+
