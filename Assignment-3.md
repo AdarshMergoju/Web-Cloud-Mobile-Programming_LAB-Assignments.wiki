@@ -15,3 +15,12 @@
 
 ![code snippet](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%20-%203/Documentation/Youtube%20api/Api%20Embedded.png)
 
+* The user can search for any desired keyword.
+
+* Here are a few search results.
+
+**Keyword: Manchester United**
+![Man United](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%20-%203/Documentation/Youtube%20api/search%201.png)
+
+**Keyword: Kansas City**
+![KC](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%20-%203/Documentation/Youtube%20api/search%202.png)
