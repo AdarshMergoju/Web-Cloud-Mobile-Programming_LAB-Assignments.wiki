@@ -12,6 +12,13 @@
 
 ![email or drive](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Mobile%202/Documentation/3.png)
 
-### 4. Sent Order
+### 4. Order composed to mail
 
 ![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Mobile%202/Documentation/4.png)
+
+### 5. Placed and confirmed order
+
+![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Mobile%202/Documentation/5.png)
+
+The Source codes for this app can be found here:
+https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/tree/master/Mobile%202/Source
