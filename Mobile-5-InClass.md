@@ -59,6 +59,6 @@
 
 You may find the source code for the use cases herewith:
 
-Contacts App:
+Contacts App:https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/tree/master/Mobile5/Android-SQLite-master
 
-Firebase App:
+Firebase App:https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/tree/master/Mobile5/FireBaseApp
