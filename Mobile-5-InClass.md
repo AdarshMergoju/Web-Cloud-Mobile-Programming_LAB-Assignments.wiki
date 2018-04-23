@@ -52,8 +52,11 @@
 
 ### Retrieving forgotten password
 
+- Providing an email address and clicking the forgot password button shall direct you to change your pasword.
+
 ![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Mobile5/Documentation/f-8.png)
 
+- An email with the link to change password is sent to the user-provided email address.
 ![](https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Mobile5/Documentation/f%20-%209.png)
 
 
