@@ -52,7 +52,7 @@
 
 <a href="url"><img src= "https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%202%20-%20Mobile/FaceDetection/Documentation/3.png" height="500px" width="300px"></a>
 
-- Code Snippets
+- Code for scan results.
 
 <a href="url"><img src= "https://github.com/AdarshMergoju/Web-Cloud-Mobile-Programming_LAB-Assignments/blob/master/Assignment%202%20-%20Mobile/FaceDetection/Documentation/code%20-face.png" height="500px" width="1000px"></a>
 
